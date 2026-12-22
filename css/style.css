@@ -1,4 +1,10 @@
+/* ===== Ngjyrat e dizajnit =====
+   navy:   #1c1f3a
+   e kuqe: #e63950
+   sfondi: #f5f5f8
+*/
 
+/* ===== Bazat ===== */
 * {
     box-sizing: border-box;
 }
@@ -28,11 +34,6 @@ img {
 
 .red {
     color: #e63950;
-}
-
-/* Klasa që fsheh elementet (përdoret nga JavaScript) */
-.hidden {
-    display: none;
 }
 
 /* Fokusi i dukshëm me tastin Tab */
@@ -115,16 +116,6 @@ nav a.btn {
 .btn-outline {
     background-color: transparent;
     border-color: #ffffff;
-}
-
-.btn-light {
-    color: #1c1f3a;
-    background-color: white;
-    border-color: #1c1f3a;
-}
-
-.btn-light:hover {
-    background-color: #eef0f6;
 }
 
 /* ===== Shiriti me informacione (chips) ===== */
@@ -238,22 +229,6 @@ nav a.btn {
 .tag-teal   { color: #1f6a6f; background-color: #d9f1f2; }
 .tag-blue   { color: #24438f; background-color: #e1e8fb; }
 
-/* ===== Titulli i faqeve të brendshme ===== */
-.page-title {
-    padding: 24px 0;
-    color: #d6d9ea;
-    background-color: #1c1f3a;
-}
-
-.page-title h1 {
-    margin: 0 0 8px 0;
-    color: white;
-}
-
-.page-title p {
-    margin: 0;
-}
-
 /* ===== Seksionet ===== */
 main {
     padding-bottom: 32px;
@@ -305,6 +280,87 @@ main {
     color: #1c1f3a;
 }
 
+/* ===== Formulari ===== */
+.form-group {
+    margin-bottom: 14px;
+}
+
+label {
+    display: block;
+    margin-bottom: 4px;
+    font-weight: bold;
+}
+
+input,
+select,
+textarea {
+    width: 100%;
+    padding: 10px;
+    font-size: 16px;
+    border: 1px solid #c4c8d6;
+    border-radius: 8px;
+}
+
+/* ===== Footer ===== */
+footer {
+    padding: 16px 0;
+    color: #d6d9ea;
+    background-color: #1c1f3a;
+    text-align: center;
+    border-top: 4px solid #e63950;
+}
+
+/* ===== Telefon: titull më i vogël ===== */
+@media (max-width: 500px) {
+    .hero h1 {
+        font-size: 36px;
+    }
+}
+
+/* ===== Desktop: llogaritësi në dy kolona ===== */
+@media (min-width: 700px) {
+    .calc {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 16px;
+    }
+}
+
+/* ===================================================
+   NJOFTIMET (njoftimet.html)
+   =================================================== */
+
+/* Klasa që fsheh elementet (përdoret nga JavaScript) */
+.hidden {
+    display: none;
+}
+
+.btn-light {
+    color: #1c1f3a;
+    background-color: white;
+    border-color: #1c1f3a;
+}
+
+.btn-light:hover {
+    background-color: #eef0f6;
+}
+
+/* ===== Titulli i faqeve të brendshme ===== */
+.page-title {
+    padding: 24px 0;
+    color: #d6d9ea;
+    background-color: #1c1f3a;
+}
+
+.page-title h1 {
+    margin: 0 0 8px 0;
+    color: white;
+}
+
+.page-title p {
+    margin: 0;
+}
+
 /* ===== Njoftimet (kartelat me Grid) ===== */
 .buttons {
     margin: 8px 0 16px 0;
@@ -342,51 +398,7 @@ main {
     margin-bottom: 8px;
 }
 
-/* ===== Formulari ===== */
-.steps {
-    display: flex;
-    flex-wrap: wrap;
-    margin: 0 0 20px 0;
-    padding: 6px;
-    background-color: #f0f1f6;
-    border-radius: 10px;
-    list-style-position: inside;
-}
-
-.steps li {
-    padding: 6px 12px;
-    font-size: 14px;
-    color: #6b7085;
-}
-
-.steps li.active {
-    color: #e63950;
-    font-weight: bold;
-    background-color: white;
-    border-radius: 8px;
-}
-
-.form-group {
-    margin-bottom: 14px;
-}
-
-label {
-    display: block;
-    margin-bottom: 4px;
-    font-weight: bold;
-}
-
-input,
-select,
-textarea {
-    width: 100%;
-    padding: 10px;
-    font-size: 16px;
-    border: 1px solid #c4c8d6;
-    border-radius: 8px;
-}
-
-/* ===== Mesazhet ===== */
+/* ===== Mesazhi i kërkimit ===== */
 .message {
     padding: 10px 14px;
     background-color: #fdf0cc;
@@ -394,47 +406,10 @@ textarea {
     border-radius: 8px;
 }
 
-.error {
-    color: #8a1c2c;
-    background-color: #fde3e7;
-    border-color: #e63950;
-}
-
-.confirmation {
-    margin-top: 16px;
-    padding: 0 14px;
-    background-color: #dcf5e7;
-    border: 1px solid #1d7a4a;
-    border-radius: 8px;
-}
-
-/* ===== Footer ===== */
-footer {
-    padding: 16px 0;
-    color: #d6d9ea;
-    background-color: #1c1f3a;
-    text-align: center;
-    border-top: 4px solid #e63950;
-}
-
-/* ===== Telefon: titull më i vogël ===== */
-@media (max-width: 500px) {
-    .hero h1 {
-        font-size: 36px;
-    }
-}
-
-/* ===== Desktop ===== */
+/* ===== Desktop: kartelat në dy kolona ===== */
 @media (min-width: 700px) {
     .cards {
         grid-template-columns: repeat(2, 1fr);
-    }
-
-    .form-row,
-    .calc {
-        display: grid;
-        grid-template-columns: 1fr 1fr;
-        gap: 16px;
     }
 }
 
