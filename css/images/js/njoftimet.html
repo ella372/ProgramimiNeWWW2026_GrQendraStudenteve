@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Njoftimet | QS Kosovë</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <div class="container header-inner">
+            <a href="index.html" class="logo">QS Kosovë</a>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Ballina</a></li>
+                    <li><a href="njoftimet.html" class="active">Njoftimet</a></li>
+                    <li><a href="aplikimi.html">Aplikimi</a></li>
+                    <li><a href="aplikimi.html" class="btn">Apliko tani →</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="page-title">
+            <div class="container">
+                <h1>Njoftimet</h1>
+                <p>Afatet, konkurset dhe lajmet më të reja të Qendrës së Studentëve.</p>
+            </div>
+        </section>
+
+        <div class="container layout">
+            <section class="section">
+                <h2>Kërko njoftime</h2>
+                <label for="kerkimi">Titulli i njoftimit</label>
+                <input type="text" id="kerkimi" name="kerkimi" placeholder="p.sh. konkurs">
+                <div class="buttons">
+                    <button type="button" id="butoniKerko" class="btn">Kërko</button>
+                    <button type="button" id="butoniTeGjitha" class="btn btn-light">Shfaq të gjitha</button>
+                </div>
+                <p id="mesazhiKerkimit" class="message hidden">Nuk u gjet asnjë njoftim me këtë titull.</p>
+
+                <div class="cards">
+                    <article class="card">
+                        <span class="tag tag-red">Njoftim</span>
+                        <p class="date">19 maj 2026</p>
+                        <h3>Rezultatet e verifikimit të aplikimeve</h3>
+                        <p>Lista e studentëve që e kanë kaluar fazën e verifikimit për konvikt është publikuar në zyrën e qendrës.</p>
+                    </article>
+                    <article class="card">
+                        <span class="tag tag-yellow">Konkurs</span>
+                        <p class="date">14 maj 2026</p>
+                        <h3>Konkurs pune – Qendra e Studentëve 2026</h3>
+                        <p>Qendra shpall konkurs për pozitën e zyrtarit administrativ. Afati i aplikimit është 15 ditë.</p>
+                    </article>
+                    <article class="card">
+                        <span class="tag tag-teal">Strehim</span>
+                        <p class="date">10 maj 2026</p>
+                        <h3>Aplikimi për konvikt 2025/26</h3>
+                        <p>Aplikimi bëhet online deri më 30 qershor. Dokumentet dorëzohen pas konfirmimit.</p>
+                    </article>
+                    <article class="card">
+                        <span class="tag tag-red">Aktivitet</span>
+                        <p class="date">5 maj 2026</p>
+                        <h3>Turneu i basketbollit 2026</h3>
+                        <p>Regjistrimi i ekipeve fillon të hënën. Çdo ekip ka 5 lojtarë dhe 2 rezerva.</p>
+                    </article>
+                    <article class="card">
+                        <span class="tag tag-yellow">Mensë</span>
+                        <p class="date">2 maj 2026</p>
+                        <h3>Orari i ri i mensës</h3>
+                        <p>Nga muaji maj, mensa punon çdo ditë nga ora 11:30 deri në ora 20:00.</p>
+                    </article>
+                    <article class="card">
+                        <span class="tag tag-blue">Pagesa</span>
+                        <p class="date">28 prill 2026</p>
+                        <h3>Afati për pagesën e qershorit</h3>
+                        <p>Pagesa mujore për konvikt duhet të kryhet deri më 30 qershor, online ose në bankë.</p>
+                    </article>
+                </div>
+            </section>
+
+            <aside class="section side-box">
+                <h2>Keni një pyetje?</h2>
+                <p>Nëse njoftimi nuk i jep përgjigje pyetjes suaj, na kontaktoni drejtpërdrejt.</p>
+                <a href="aplikimi.html" class="btn">Kontakto →</a>
+            </aside>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>© 2026 QS Kosovë – Projekt studentor për lëndën Programimi në WWW.</p>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
