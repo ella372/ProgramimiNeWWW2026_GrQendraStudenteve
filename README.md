@@ -13,6 +13,12 @@ Website i vogël për Qendrën e Studentëve, i ndërtuar sipas posterit tonë t
 - Ela Tafilaj
 - Ajshe Asllani
 
+## Hapja e projektit
+
+1. Klononi repository-n: `git clone https://github.com/ella372/ProgramimiNeWWW2026_GrQendraStudenteve.git`
+2. Hapni skedarin `index.html` në shfletues (Chrome, Firefox ose Edge).
+3. Nuk nevojitet server, instalim apo internet.
+
 
 ## Struktura
 
