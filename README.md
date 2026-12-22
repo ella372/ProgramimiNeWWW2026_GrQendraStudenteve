@@ -44,7 +44,7 @@ Përdoruesi shkruan çmimin mujor dhe numrin e muajve dhe shtyp **Llogarit**. Vl
 | Anëtarja | Puna | Commit-et |
 |---|---|---|
 | Pranvera | `index.html`, CSS bazë (menyja, hero, butonat, footer), JavaScript C – llogaritësi i pagesës | `0d1550b` Ballina dhe stili bazë i faqes; `c9e1adb` Zgjidhja e konfliktit |
-| Ela | `njoftimet.html`, CSS i kartelave, JavaScript A – kërkimi, rregullimi i strukturës, README | `56d02fc` Faqja e njoftimeve dhe kërkimi sipas titullit; `35c984c` README dhe rregullimi i skedarëve |
+| Ela | `njoftimet.html`, CSS i kartelave, JavaScript A – kërkimi, rregullimi i strukturës, README | `56d02fc` Faqja e njoftimeve dhe kërkimi sipas titullit; `041a81e` README dhe rregullimi i skedarëve |
 | Ajshe | `aplikimi.html`, `images/kontakti.svg`, CSS i formularit, JavaScript B – validimi i formularit | `5a1dd02` Vendosja e faqes së aplikimit; `bf90905` Vendosja e fotos 'kontakti' |
 | Të treja | Testimi në 360 px dhe 1000 px, navigimi me Tab, kontrolli përfundimtar | punë e përbashkët |
 
