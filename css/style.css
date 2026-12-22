@@ -1,0 +1,448 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.6;
+    color: #1f2333;
+    background-color: #f5f5f8;
+}
+
+h1, h2, h3 {
+    line-height: 1.2;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+.container {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 16px;
+}
+
+.red {
+    color: #e63950;
+}
+
+/* Klasa që fsheh elementet (përdoret nga JavaScript) */
+.hidden {
+    display: none;
+}
+
+/* Fokusi i dukshëm me tastin Tab */
+a:focus,
+button:focus,
+input:focus,
+select:focus,
+textarea:focus {
+    outline: 3px solid #f5b400;
+}
+
+/* ===== Header dhe menyja ===== */
+header {
+    background-color: #1c1f3a;
+    padding: 10px 0;
+}
+
+.header-inner {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    color: white;
+    font-size: 20px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+nav ul {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+nav a {
+    display: block;
+    margin: 4px;
+    padding: 6px 12px;
+    color: #d6d9ea;
+    text-decoration: none;
+    border-radius: 20px;
+}
+
+nav a:hover,
+nav a.active {
+    color: white;
+    background-color: #2f3360;
+}
+
+nav a.btn {
+    color: white;
+    background-color: #e63950;
+}
+
+/* ===== Butonat ===== */
+.btn {
+    display: inline-block;
+    margin: 4px 4px 4px 0;
+    padding: 10px 20px;
+    font-size: 16px;
+    font-weight: bold;
+    color: white;
+    background-color: #e63950;
+    border: 2px solid #e63950;
+    border-radius: 25px;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.btn:hover {
+    background-color: #c92c42;
+}
+
+.btn-outline {
+    background-color: transparent;
+    border-color: #ffffff;
+}
+
+.btn-light {
+    color: #1c1f3a;
+    background-color: white;
+    border-color: #1c1f3a;
+}
+
+.btn-light:hover {
+    background-color: #eef0f6;
+}
+
+/* ===== Shiriti me informacione (chips) ===== */
+.chips {
+    display: flex;
+    flex-wrap: wrap;
+    margin: 12px 0;
+    padding: 0;
+    list-style: none;
+}
+
+.chip {
+    margin: 4px;
+    padding: 4px 12px;
+    font-size: 14px;
+    font-weight: bold;
+    border-radius: 20px;
+}
+
+.chip-red    { color: #b3263a; background-color: #fde3e7; }
+.chip-green  { color: #1d7a4a; background-color: #dcf5e7; }
+.chip-yellow { color: #8a5a00; background-color: #fdf0cc; }
+.chip-blue   { color: #24438f; background-color: #e1e8fb; }
+
+/* ===== Hero ===== */
+.hero {
+    padding: 40px 0;
+    color: #d6d9ea;
+    background-color: #1c1f3a;
+}
+
+.hero-inner {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+}
+
+.hero-text {
+    flex: 1 1 320px;
+    padding-right: 24px;
+}
+
+.hero h1 {
+    margin: 16px 0;
+    font-size: 48px;
+    color: white;
+}
+
+.badge {
+    padding: 4px 12px;
+    font-size: 13px;
+    color: white;
+    background-color: #e63950;
+    border-radius: 20px;
+}
+
+.stats {
+    display: flex;
+    margin-top: 16px;
+}
+
+.stats p {
+    margin: 0 28px 0 0;
+    font-size: 14px;
+}
+
+.stats strong {
+    display: block;
+    font-size: 28px;
+    color: white;
+}
+
+.hero-cards {
+    flex: 1 1 320px;
+}
+
+.hero-card {
+    margin: 12px 0;
+    padding: 14px 18px;
+    border-radius: 10px;
+}
+
+.hero-card h2 {
+    margin: 8px 0 4px 0;
+    font-size: 18px;
+    color: white;
+}
+
+.hero-card p {
+    margin: 0;
+    font-size: 14px;
+}
+
+.card-teal  { background-color: #1f4a4f; }
+.card-red   { background-color: #4f2236; }
+.card-brown { background-color: #4a3a24; }
+
+/* ===== Etiketat (tag) ===== */
+.tag {
+    padding: 2px 10px;
+    font-size: 12px;
+    font-weight: bold;
+    text-transform: uppercase;
+    color: white;
+    background-color: #e63950;
+    border-radius: 12px;
+}
+
+.tag-red    { color: #b3263a; background-color: #fde3e7; }
+.tag-yellow { color: #8a5a00; background-color: #fdf0cc; }
+.tag-teal   { color: #1f6a6f; background-color: #d9f1f2; }
+.tag-blue   { color: #24438f; background-color: #e1e8fb; }
+
+/* ===== Titulli i faqeve të brendshme ===== */
+.page-title {
+    padding: 24px 0;
+    color: #d6d9ea;
+    background-color: #1c1f3a;
+}
+
+.page-title h1 {
+    margin: 0 0 8px 0;
+    color: white;
+}
+
+.page-title p {
+    margin: 0;
+}
+
+/* ===== Seksionet ===== */
+main {
+    padding-bottom: 32px;
+}
+
+.section {
+    margin-top: 24px;
+    padding: 4px 20px 20px 20px;
+    background-color: white;
+    border: 1px solid #e2e4ee;
+    border-radius: 12px;
+}
+
+.section h2 {
+    color: #1c1f3a;
+}
+
+.list {
+    padding-left: 20px;
+}
+
+.list li {
+    margin-bottom: 8px;
+}
+
+.two-cols {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+}
+
+.two-cols ul,
+.two-cols img {
+    flex: 1 1 300px;
+}
+
+.two-cols img {
+    max-width: 420px;
+}
+
+/* ===== Pagesat (llogaritësi) ===== */
+.payment {
+    border-top: 6px solid #e63950;
+}
+
+.result {
+    font-size: 18px;
+    font-weight: bold;
+    color: #1c1f3a;
+}
+
+/* ===== Njoftimet (kartelat me Grid) ===== */
+.buttons {
+    margin: 8px 0 16px 0;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 16px;
+}
+
+.card {
+    padding: 16px;
+    border: 1px solid #e2e4ee;
+    border-left: 4px solid #e63950;
+    border-radius: 10px;
+}
+
+.card h3 {
+    margin: 4px 0 8px 0;
+    color: #1c1f3a;
+}
+
+.card p {
+    margin: 0;
+}
+
+.card .date {
+    float: right;
+    font-size: 13px;
+    color: #6b7085;
+}
+
+.side-box h2 {
+    margin-bottom: 8px;
+}
+
+/* ===== Formulari ===== */
+.steps {
+    display: flex;
+    flex-wrap: wrap;
+    margin: 0 0 20px 0;
+    padding: 6px;
+    background-color: #f0f1f6;
+    border-radius: 10px;
+    list-style-position: inside;
+}
+
+.steps li {
+    padding: 6px 12px;
+    font-size: 14px;
+    color: #6b7085;
+}
+
+.steps li.active {
+    color: #e63950;
+    font-weight: bold;
+    background-color: white;
+    border-radius: 8px;
+}
+
+.form-group {
+    margin-bottom: 14px;
+}
+
+label {
+    display: block;
+    margin-bottom: 4px;
+    font-weight: bold;
+}
+
+input,
+select,
+textarea {
+    width: 100%;
+    padding: 10px;
+    font-size: 16px;
+    border: 1px solid #c4c8d6;
+    border-radius: 8px;
+}
+
+/* ===== Mesazhet ===== */
+.message {
+    padding: 10px 14px;
+    background-color: #fdf0cc;
+    border: 1px solid #f5b400;
+    border-radius: 8px;
+}
+
+.error {
+    color: #8a1c2c;
+    background-color: #fde3e7;
+    border-color: #e63950;
+}
+
+.confirmation {
+    margin-top: 16px;
+    padding: 0 14px;
+    background-color: #dcf5e7;
+    border: 1px solid #1d7a4a;
+    border-radius: 8px;
+}
+
+/* ===== Footer ===== */
+footer {
+    padding: 16px 0;
+    color: #d6d9ea;
+    background-color: #1c1f3a;
+    text-align: center;
+    border-top: 4px solid #e63950;
+}
+
+/* ===== Telefon: titull më i vogël ===== */
+@media (max-width: 500px) {
+    .hero h1 {
+        font-size: 36px;
+    }
+}
+
+/* ===== Desktop ===== */
+@media (min-width: 700px) {
+    .cards {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .form-row,
+    .calc {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 16px;
+    }
+}
+
+@media (min-width: 900px) {
+    .layout {
+        display: grid;
+        grid-template-columns: 3fr 1fr;
+        gap: 24px;
+        align-items: start;
+    }
+}
