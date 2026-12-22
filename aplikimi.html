@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aplikim për konvikt | QS Kosovë</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <div class="container header-inner">
+            <a href="index.html" class="logo">QS Kosovë</a>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Ballina</a></li>
+                    <li><a href="njoftimet.html">Njoftimet</a></li>
+                    <li><a href="aplikimi.html" class="active">Aplikimi</a></li>
+                    <li><a href="aplikimi.html" class="btn">Apliko tani →</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="page-title">
+            <div class="container">
+                <h1>Aplikim për konvikt</h1>
+                <p>Viti akademik 2025/2026 · Plotësoni formularin online.</p>
+            </div>
+        </section>
+
+        <div class="container layout">
+            <section class="section">
+                <h2>Të dhënat e studentit</h2>
+                <ol class="steps">
+                    <li class="active">Të dhënat</li>
+                    <li>Akademike</li>
+                    <li>Dokumentet</li>
+                    <li>Konfirmo</li>
+                </ol>
+
+                <form id="formulari">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="emri">Emri *</label>
+                            <input type="text" id="emri" name="emri" placeholder="p.sh. Leart" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="mbiemri">Mbiemri *</label>
+                            <input type="text" id="mbiemri" name="mbiemri" placeholder="p.sh. Krasniqi" required>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email-i *</label>
+                        <input type="email" id="email" name="email" placeholder="emri@student.uni-pr.edu" required>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="fakulteti">Fakulteti *</label>
+                            <select id="fakulteti" name="fakulteti" required>
+                                <option value="">-- Zgjidhni --</option>
+                                <option value="Shkenca Kompjuterike">Shkenca Kompjuterike</option>
+                                <option value="Ekonomik">Ekonomik</option>
+                                <option value="Juridik">Juridik</option>
+                                <option value="Mjekësi">Mjekësi</option>
+                                <option value="Filologjik">Filologjik</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="viti">Viti i studimeve (1–5) *</label>
+                            <input type="number" id="viti" name="viti" min="1" max="5" required>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="shenim">Shënim (opsional)</label>
+                        <textarea id="shenim" name="shenim" rows="3"></textarea>
+                    </div>
+
+                    <p id="gabimet" class="message error hidden"></p>
+                    <button type="submit" class="btn">Dërgo aplikimin →</button>
+                </form>
+
+                <div id="konfirmimi" class="confirmation hidden">
+                    <h3>Aplikimi u plotësua (demonstrim)</h3>
+                    <p id="permbledhja"></p>
+                    <p>Ky është vetëm demonstrim. Të dhënat nuk janë dërguar me email dhe nuk janë ruajtur në server.</p>
+                </div>
+            </section>
+
+            <aside class="section side-box">
+                <h2>Kontakti</h2>
+                <img src="images/kontakti.svg" alt="Ilustrim i një studenteje që plotëson aplikimin në laptop">
+                <ul class="list">
+                    <li><strong>Adresa:</strong> Rruga e Studentëve, Prishtinë</li>
+                    <li><strong>Telefoni:</strong> +383 38 000 000</li>
+                    <li><strong>Orari:</strong> E hënë – E premte, 08:00–16:00</li>
+                </ul>
+            </aside>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>© 2026 QS Kosovë – Projekt studentor për lëndën Programimi në WWW.</p>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
