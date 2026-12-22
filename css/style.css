@@ -421,3 +421,55 @@ footer {
         align-items: start;
     }
 }
+
+/* ===================================================
+   APLIKIMI (aplikimi.html)
+   =================================================== */
+
+/* ===== Hapat e formularit ===== */
+.steps {
+    display: flex;
+    flex-wrap: wrap;
+    margin: 0 0 20px 0;
+    padding: 6px;
+    background-color: #f0f1f6;
+    border-radius: 10px;
+    list-style-position: inside;
+}
+
+.steps li {
+    padding: 6px 12px;
+    font-size: 14px;
+    color: #6b7085;
+}
+
+.steps li.active {
+    color: #e63950;
+    font-weight: bold;
+    background-color: white;
+    border-radius: 8px;
+}
+
+/* ===== Mesazhet ===== */
+.error {
+    color: #8a1c2c;
+    background-color: #fde3e7;
+    border-color: #e63950;
+}
+
+.confirmation {
+    margin-top: 16px;
+    padding: 0 14px;
+    background-color: #dcf5e7;
+    border: 1px solid #1d7a4a;
+    border-radius: 8px;
+}
+
+/* ===== Desktop: fushat krah për krah ===== */
+@media (min-width: 700px) {
+    .form-row {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 16px;
+    }
+}

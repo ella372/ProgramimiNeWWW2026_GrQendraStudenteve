@@ -1,131 +1,94 @@
-// ---------- A. Kërkimi sipas titullit (aktivitetet.html) ----------
-const kerkimi = document.getElementById("kerkimi");
-const shfaqTeGjitha = document.getElementById("shfaqTeGjitha");
-const mesazhiKerkimit = document.getElementById("mesazhiKerkimit");
-const kartelat = document.querySelectorAll(".card");
+// QS Kosovë – JavaScript
+// I njëjti skedar lidhet me të tri faqet, prandaj me "if"
+// kontrollojmë nëse elementi ekziston në faqen aktuale.
 
-function kerkoAktivitete() {
-    const teksti = kerkimi.value.trim().toLowerCase();
-    let numriRezultateve = 0;
 
-    for (let i = 0; i < kartelat.length; i++) {
-        const titulli = kartelat[i].querySelector("h3").textContent.toLowerCase();
+// ===== A. Kërkimi sipas titullit (njoftimet.html) =====
+const butoniKerko = document.querySelector("#butoniKerko");
+const butoniTeGjitha = document.querySelector("#butoniTeGjitha");
 
-        if (titulli.includes(teksti)) {
-            kartelat[i].style.display = "flex";
-            numriRezultateve++;
-        } else {
-            kartelat[i].style.display = "none";
+if (butoniKerko) {
+    butoniKerko.addEventListener("click", function () {
+        const teksti = document.querySelector("#kerkimi").value.trim().toLowerCase();
+        const kartelat = document.querySelectorAll(".card");
+        let gjetur = 0;
+
+        for (let kartela of kartelat) {
+            const titulli = kartela.querySelector("h3").textContent.toLowerCase();
+            if (titulli.includes(teksti)) {
+                kartela.classList.remove("hidden");
+                gjetur++;
+            } else {
+                kartela.classList.add("hidden");
+            }
         }
-    }
 
-    // Mesazhi shfaqet vetëm kur nuk ka asnjë rezultat
-    if (numriRezultateve === 0) {
-        mesazhiKerkimit.style.display = "block";
-    } else {
-        mesazhiKerkimit.style.display = "none";
-    }
-}
+        if (gjetur == 0) {
+            document.querySelector("#mesazhiKerkimit").classList.remove("hidden");
+        } else {
+            document.querySelector("#mesazhiKerkimit").classList.add("hidden");
+        }
+    });
 
-if (kerkimi) {
-    kerkimi.addEventListener("input", kerkoAktivitete);
-
-    shfaqTeGjitha.addEventListener("click", function () {
-        kerkimi.value = "";
-        kerkoAktivitete();
+    butoniTeGjitha.addEventListener("click", function () {
+        document.querySelector("#kerkimi").value = "";
+        const kartelat = document.querySelectorAll(".card");
+        for (let kartela of kartelat) {
+            kartela.classList.remove("hidden");
+        }
+        document.querySelector("#mesazhiKerkimit").classList.add("hidden");
     });
 }
 
 
-// ---------- B. Formulari interaktiv (regjistrimi.html) ----------
-const formulari = document.getElementById("formulari");
-const gabimet = document.getElementById("gabimet");
-const konfirmimi = document.getElementById("konfirmimi");
-const permbledhja = document.getElementById("permbledhja");
+// ===== B. Formulari interaktiv (aplikimi.html) =====
+const formulari = document.querySelector("#formulari");
 
 if (formulari) {
-    formulari.addEventListener("submit", function (event) {
-        event.preventDefault(); // ndalon dërgimin real të formularit
+    formulari.addEventListener("submit", function (e) {
+        e.preventDefault(); // ndalon dërgimin real
 
-        const emri = document.getElementById("emri").value.trim();
-        const email = document.getElementById("email").value.trim();
-        const aktiviteti = document.getElementById("aktiviteti").value;
-        const viti = document.getElementById("viti").value;
+        const emri = document.querySelector("#emri").value.trim();
+        const mbiemri = document.querySelector("#mbiemri").value.trim();
+        const email = document.querySelector("#email").value;
+        const fakulteti = document.querySelector("#fakulteti").value;
+        const viti = document.querySelector("#viti").value;
 
-        // Kontrolli shtesë: emri të ketë të paktën 3 karaktere pas trim()
+        const gabimet = document.querySelector("#gabimet");
+        const konfirmimi = document.querySelector("#konfirmimi");
+
+        // Kontrolli shtesë: emri me të paktën 3 karaktere pas trim()
         if (emri.length < 3) {
-            gabimet.textContent = "Emri duhet të ketë të paktën 3 karaktere (pa hapësirat në fillim dhe në fund).";
-            gabimet.style.display = "block";
-            konfirmimi.style.display = "none";
-            return;
+            gabimet.textContent = "Emri duhet të ketë të paktën 3 karaktere.";
+            gabimet.classList.remove("hidden");
+            konfirmimi.classList.add("hidden");
+        } else {
+            gabimet.classList.add("hidden");
+            document.querySelector("#permbledhja").textContent =
+                emri + " " + mbiemri + " (" + email + "), fakulteti " + fakulteti + ", viti " + viti + ".";
+            konfirmimi.classList.remove("hidden");
         }
-
-        // Të dhënat janë të sakta: shfaqim përmbledhjen në faqe
-        gabimet.style.display = "none";
-        permbledhja.textContent = emri + " (" + email + "), viti " + viti +
-            ", u regjistrua për: " + aktiviteti + ".";
-        konfirmimi.style.display = "block";
-
-        formulari.reset();
     });
 }
 
 
-// ---------- C. Lista e të preferuarave (aktivitetet.html) ----------
-const listaPreferuar = document.getElementById("listaPreferuar");
-const numeruesi = document.getElementById("numeruesi");
-const listaBosh = document.getElementById("listaBosh");
-const butonatShto = document.querySelectorAll(".btn-add");
+// ===== C. Llogaritësi i pagesës (index.html) =====
+const butoniLlogarit = document.querySelector("#butoniLlogarit");
 
-function perditesoNumeruesin() {
-    const numri = listaPreferuar.children.length;
-    numeruesi.textContent = numri;
+if (butoniLlogarit) {
+    butoniLlogarit.addEventListener("click", function () {
+        const cmimi = parseInt(document.querySelector("#cmimi").value);
+        const muajt = parseInt(document.querySelector("#muajt").value);
+        const rezultati = document.querySelector("#rezultati");
 
-    if (numri === 0) {
-        listaBosh.style.display = "block";
-    } else {
-        listaBosh.style.display = "none";
-    }
-}
-
-function shtoNeListe(butoni) {
-    const kartela = butoni.parentElement;
-    const titulli = kartela.querySelector("h3").textContent;
-
-    const elementi = document.createElement("li");
-
-    const emertimi = document.createElement("span");
-    emertimi.textContent = titulli;
-
-    const butoniHiq = document.createElement("button");
-    butoniHiq.type = "button";
-    butoniHiq.className = "btn btn-small btn-remove";
-    butoniHiq.textContent = "Hiq";
-
-    // Heqja e aktivitetit nga lista
-    butoniHiq.addEventListener("click", function () {
-        elementi.remove();
-        butoni.disabled = false;
-        butoni.textContent = "Shto në listë";
-        perditesoNumeruesin();
+        // Kontrolli i hyrjeve
+        if (isNaN(cmimi) || cmimi <= 0) {
+            rezultati.textContent = "Shkruani një çmim më të madh se 0.";
+        } else if (isNaN(muajt) || muajt < 1 || muajt > 12) {
+            rezultati.textContent = "Numri i muajve duhet të jetë nga 1 deri në 12.";
+        } else {
+            const totali = cmimi * muajt;
+            rezultati.textContent = "Totali: " + cmimi + " € × " + muajt + " muaj = " + totali + " €";
+        }
     });
-
-    elementi.appendChild(emertimi);
-    elementi.appendChild(butoniHiq);
-    listaPreferuar.appendChild(elementi);
-
-    // I njëjti aktivitet nuk mund të shtohet dy herë
-    butoni.disabled = true;
-    butoni.textContent = "Në listë";
-    perditesoNumeruesin();
-}
-
-if (listaPreferuar) {
-    for (let i = 0; i < butonatShto.length; i++) {
-        butonatShto[i].addEventListener("click", function () {
-            shtoNeListe(butonatShto[i]);
-        });
-    }
-
-    perditesoNumeruesin();
 }
